@@ -1,0 +1,12 @@
+.git
+.next
+node_modules
+.env
+.env.*
+*.pem
+*.key
+secrets*
+.claude
+*.md
+Dockerfile
+compose.yaml

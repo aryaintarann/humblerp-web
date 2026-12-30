@@ -13,7 +13,7 @@ const body = Barlow({ subsets: ["latin"], weight: ["400", "600"], variable: "--f
 
 const title = `${site.name} | Server Roleplay FiveM`;
 
-const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+const host = process.env.SITE_HOST || process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
 export const metadata: Metadata = {
   metadataBase: new URL(host ? `https://${host}` : "http://localhost:3000"),
