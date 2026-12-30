@@ -1,0 +1,37 @@
+# dependencies
+node_modules/
+
+# build output
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+coverage/
+
+# secrets: never commit these (.env.example holds names only)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets*
+
+# deploy
+.vercel/
+
+# logs
+*.log
+npm-debug.log*
+
+# OS and editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# local tooling, regenerated or personal
+AGENTS.md
+.claude/
