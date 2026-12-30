@@ -1,0 +1,16 @@
+services:
+  web:
+    build:
+      context: .
+      args:
+        SITE_HOST: ${SITE_HOST:-}
+    # filled from .env, or from the stack's environment variables in Portainer
+    environment:
+      DISCORD_BOT_TOKEN: ${DISCORD_BOT_TOKEN:-}
+      DISCORD_GALLERY_CHANNEL_ID: ${DISCORD_GALLERY_CHANNEL_ID:-}
+      DISCORD_BUCIN_CHANNEL_ID: ${DISCORD_BUCIN_CHANNEL_ID:-}
+      SITE_HOST: ${SITE_HOST:-}
+    ports:
+      - "3000:3000"
+    init: true
+    restart: unless-stopped

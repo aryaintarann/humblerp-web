@@ -9,4 +9,4 @@ secrets*
 .claude
 *.md
 Dockerfile
-compose.yaml
+docker-compose.yml

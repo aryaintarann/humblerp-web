@@ -21,6 +21,8 @@ docker compose up -d --build  # http://IP-SERVER:3000
 
 Update: `git pull`, lalu `docker compose up -d --build`. Log: `docker compose logs -f`.
 
+Lewat Portainer: Stacks > Add stack > Repository, Compose path `docker-compose.yml`, lalu isi variabel dari `.env.example` di Environment variables.
+
 Token Discord tidak ikut ke dalam image, jadi setelah build beranda sempat tampil Offline tanpa foto. Buka beranda sekitar 2 menit kemudian, lalu muat ulang.
 
 Untuk publik, pasang HTTPS di depan port 3000 (reverse proxy atau Cloudflare Tunnel).
