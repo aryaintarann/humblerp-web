@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Anton, Barlow } from "next/font/google";
+import { Intro, IntroScript } from "@/components/effects/intro";
 import { Effects } from "@/components/effects/pointer-effects";
 import { Nav } from "@/components/layout/dock-nav";
 import { SiteFooter } from "@/components/layout/site-footer";
@@ -32,8 +33,12 @@ export const viewport: Viewport = { themeColor: "#090909" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" data-scroll-behavior="smooth" className={`${display.variable} ${body.variable}`}>
+    <html lang="id" data-scroll-behavior="smooth" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
+      <head>
+        <IntroScript />
+      </head>
       <body>
+        <Intro />
         <a className="skip" href="#konten">Lewati ke konten</a>
         <SiteHeader />
         <Nav />

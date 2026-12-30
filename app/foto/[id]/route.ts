@@ -19,6 +19,8 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
   return new Response(file.body, {
     headers: {
       "Content-Type": type,
+      // a photo never changes, so the CDN answers repeat downloads instead of this function
+      "Cache-Control": "public, max-age=3600, s-maxage=86400",
       "Content-Disposition": `attachment; filename="humble-roleplay-${id}.${extension}"`,
     },
   });

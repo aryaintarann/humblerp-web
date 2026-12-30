@@ -10,7 +10,7 @@ npm run build
 ```
 
 ## Deploy ke Vercel
-Import repo ini, set Production Branch ke `production`. Isi `DISCORD_BOT_TOKEN`, `DISCORD_GALLERY_CHANNEL_ID`, dan `DISCORD_BUCIN_CHANNEL_ID` (lihat `.env.example`) untuk galeri.
+Import repo ini, set Production Branch ke `production`. Isi `DISCORD_BOT_TOKEN`, `DISCORD_GALLERY_CHANNEL_ID`, dan `DISCORD_BUCIN_CHANNEL_ID` (lihat `.env.example`) untuk galeri. Jumlah pemain dibaca dari status bot Discord kota, jadi bot website perlu **Presence Intent** aktif di Discord Developer Portal.
 
 ## Mengubah isi
 Link, job, dan langkah join ada di `lib/site.ts`. Teks "Tentang" ada di `components/sections/about.tsx`.

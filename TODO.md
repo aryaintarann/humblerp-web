@@ -8,3 +8,4 @@
   - Menu dock "Spek PC" ikut jadi "Galeri".
   - Dua baris: Warga (`DISCORD_GALLERY_CHANNEL_ID`) dan Bucin (`DISCORD_BUCIN_CHANNEL_ID`).
 - [ ] Isi ketiga variabel Discord di Vercel sebelum deploy.
+- [ ] Setelah deploy, cek "Kota saat ini" tampil Online di Vercel.

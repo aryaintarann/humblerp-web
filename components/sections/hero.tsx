@@ -5,6 +5,15 @@ import { site } from "@/lib/site";
 export function Hero() {
   return (
     <section id="beranda" className="hero">
+      <Image
+        className="hero-bg"
+        src="/images/hero-city.jpg"
+        alt=""
+        fill
+        sizes="100vw"
+        loading="eager"
+        fetchPriority="high"
+      />
       <div className="wrap hero-grid">
         <div className="hero-copy">
           <h1>

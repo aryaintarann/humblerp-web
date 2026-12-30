@@ -31,6 +31,12 @@ Indonesian copy, floating dock, and Humble red/black/silver theme. Do
 not copy the reference's source, text, images, logo, or facts (age
 limit, whitelist flow, application form) as if they were ours.
 
+## Composition lock
+
+The layout, colour, type and motion rules in `COMPOSITION.md` are binding for every UI change. Read it before adding or editing anything visual, and run its checklist before calling the work done. If a request needs to break one of its rules, say which rule and ask first.
+
+@COMPOSITION.md
+
 ## 1. Required workflow
 
 Before changing code:
