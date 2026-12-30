@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import { Section } from "@/components/ui/section";
+import { pageMeta } from "@/lib/seo";
 import { freeJobs, site, whitelistJobs } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: `Pekerjaan | ${site.name}`,
-  description: "Daftar pekerjaan whitelist dan pekerjaan bebas di kota Humble Roleplay.",
-};
+export const metadata = pageMeta(
+  "/pekerjaan",
+  `Pekerjaan di Kota | ${site.name}`,
+  "Daftar pekerjaan whitelist dan pekerjaan bebas di kota Humble Roleplay, server FiveM Indonesia dan Malaysia.",
+);
 
 export default function Jobs() {
   return (

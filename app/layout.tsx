@@ -5,28 +5,17 @@ import { Effects } from "@/components/effects/pointer-effects";
 import { Nav } from "@/components/layout/dock-nav";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
+import { siteUrl } from "@/lib/seo";
 import { site } from "@/lib/site";
 import "./globals.css";
 
 const display = Anton({ subsets: ["latin"], weight: "400", variable: "--font-display" });
 const body = Barlow({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-body" });
 
-const title = `${site.name} | Server Roleplay FiveM`;
-
-const host = process.env.SITE_HOST || process.env.VERCEL_PROJECT_PRODUCTION_URL;
-
 export const metadata: Metadata = {
-  metadataBase: new URL(host ? `https://${host}` : "http://localhost:3000"),
-  title,
+  metadataBase: new URL(siteUrl),
+  title: site.name,
   description: site.description,
-  openGraph: {
-    title,
-    description: site.description,
-    siteName: site.name,
-    locale: "id_ID",
-    type: "website",
-    images: ["/images/brand-logo.png"],
-  },
 };
 
 export const viewport: Viewport = { themeColor: "#090909" };

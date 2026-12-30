@@ -103,7 +103,7 @@ export function GalleryRow({ title, photos }: { title: string; photos: Photo[] }
         {photos.map((p, i) => (
           <li key={p.id}>
             <button type="button" onClick={() => open(i)}>
-              <img src={p.thumb} alt={`Foto ${title}, ${p.date}`} width={p.width} height={p.height} loading="lazy" />
+              <img src={p.thumb} alt={`Foto ${title} di kota Humble Roleplay, ${p.date}`} width={p.width} height={p.height} loading="lazy" />
               <span className="caption" aria-hidden="true">
                 <span>{p.date}</span>
                 <Icon name="expand" />
@@ -157,7 +157,7 @@ export function GalleryRow({ title, photos }: { title: string; photos: Photo[] }
                   else if (Math.abs(moved) < 8 && e.button === 0) setZoomed(!zoomed);
                 }}
               >
-                <img key={photo.id} src={photo.full} alt={`Foto ${title}, ${photo.date}`} width={photo.width} height={photo.height} draggable={false} />
+                <img key={photo.id} src={photo.full} alt={`Foto ${title} di kota Humble Roleplay, ${photo.date}`} width={photo.width} height={photo.height} draggable={false} />
               </div>
               <button type="button" className="tool nav prev" onClick={() => show(index - 1)} aria-label="Foto sebelumnya">
                 <Icon name="left" />
